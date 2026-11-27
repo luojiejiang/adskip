@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">开屏跳过</string>
+    <string name="accessibility_service_label">开屏广告自动跳过</string>
+    <string name="accessibility_service_description">
+        该服务在检测到界面上的“跳过/关闭广告”按钮时自动点击，用于减少 App 开屏广告的等待时间。不会收集或上传任何个人信息。
+    </string>
+
+    <string name="status_title">服务状态</string>
+    <string name="status_on">✅ 已开启，正在自动跳过开屏广告</string>
+    <string name="status_off">❌ 未开启，点击下面按钮授权</string>
+    <string name="enable_service">开启无障碍服务</string>
+    <string name="disable_service">关闭服务</string>
+    <string name="whitelist_title">白名单（不处理这些 App）</string>
+    <string name="whitelist_hint">建议把银行、支付类 App 加入白名单，避免误触。</string>
+    <string name="add_to_whitelist">添加到白名单</string>
+    <string name="no_whitelist">白名单为空</string>
+    <string name="how_it_works">工作原理</string>
+    <string name="how_it_works_text">
+        本 App 通过系统无障碍服务监听屏幕上的控件，当发现“跳过”“关闭广告”“×”等按钮时自动点击，把 5 秒开屏广告压缩到接近 0 秒。\n\n它不是把广告从 App 中删除，而是代替你点击“跳过”。微信、抖音等大厂 App 可能有反自动化检测，导致失效；对安全性要求高的 App 请加入白名单。\n\n本 App 完全离线运行，不联网、不上传任何数据。
+    </string>
+    <string name="skip_count">已自动跳过：%1$d 次</string>
+    <string name="reset_count">重置计数</string>
+</resources>

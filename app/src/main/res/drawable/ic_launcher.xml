@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- 紫色圆角背景 -->
+    <path
+        android:pathData="M8,4 L40,4 A4,4 0 0 1 44,8 L44,40 A4,4 0 0 1 40,44 L8,44 A4,4 0 0 1 4,40 L4,8 A4,4 0 0 1 8,4 Z"
+        android:fillColor="#FF6200EE" />
+    <!-- 白色对勾（跳过/完成之意） -->
+    <path
+        android:pathData="M13,25 L21,33 L36,16"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="@android:color/transparent" />
+</vector>

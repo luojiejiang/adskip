@@ -76,7 +76,7 @@ class AdSkipService : AccessibilityService() {
         val root = rootInActiveWindow ?: return
         try {
             val skipNode = findSkipNode(root) ?: return
-            if (skipNode.performClick()) {
+            if (skipNode.performAction(AccessibilityNodeInfo.ACTION_CLICK)) {
                 lastClickTime = now
                 lastClickPackage = packageName
                 skipCount++

@@ -31,6 +31,12 @@ class TaskAutomationService : AccessibilityService() {
         const val KEY_LAST_RUN_DATE = "auto_task_last_date"
         const val ALIPAY_PKG = "com.eg.android.AlipayGphone"
         const val MAX_RUNTIME_MS = 180_000L
+        const val TAOBAO_PKG = "com.taobao.taobao"
+        const val RETURN_LABEL = "完成任务后返回领积分"
+        val TASK_KEYWORDS = listOf("去完成")
+        val CLAIM_KEYWORDS = listOf("开心收下", "领取成功")
+        val SKIP_KEYWORDS = listOf("领水滴", "领取水滴", "水滴")
+        val NAV_KEYWORDS = listOf("首页", "搜索", "我的淘宝", "购物车", "消息", "分类", "返回", "关闭", "取消")
     }
 
     private lateinit var prefs: SharedPreferences
@@ -254,14 +260,5 @@ class TaskAutomationService : AccessibilityService() {
     override fun onDestroy() {
         handler.removeCallbacksAndMessages(null)
         super.onDestroy()
-    }
-
-    private companion object {
-        const val TAOBAO_PKG = "com.taobao.taobao"
-        const val RETURN_LABEL = "完成任务后返回领积分"
-        val TASK_KEYWORDS = listOf("去完成")
-        val CLAIM_KEYWORDS = listOf("开心收下", "领取成功")
-        val SKIP_KEYWORDS = listOf("领水滴", "领取水滴", "水滴")
-        val NAV_KEYWORDS = listOf("首页", "搜索", "我的淘宝", "购物车", "消息", "分类", "返回", "关闭", "取消")
     }
 }

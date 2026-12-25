@@ -7,18 +7,32 @@
     </string>
 
     <string name="status_title">服务状态</string>
+    <string name="skip_switch">开屏自动跳过</string>
     <string name="status_on">✅ 已开启，正在自动跳过开屏广告</string>
-    <string name="status_off">❌ 未开启，点击下面按钮授权</string>
-    <string name="enable_service">开启无障碍服务</string>
-    <string name="disable_service">关闭服务</string>
+    <string name="status_paused">⏸ 已暂停（系统授权仍在，打开开关即生效）</string>
+    <string name="status_off">❌ 未授权，打开上方开关后到系统设置里开启一次</string>
+    <string name="revoke_auth">撤销系统无障碍授权</string>
     <string name="whitelist_title">白名单（不处理这些 App）</string>
     <string name="whitelist_hint">建议把银行、支付类 App 加入白名单，避免误触。</string>
     <string name="add_to_whitelist">添加到白名单</string>
     <string name="no_whitelist">白名单为空</string>
     <string name="how_it_works">工作原理</string>
     <string name="how_it_works_text">
-        本 App 通过系统无障碍服务监听屏幕上的控件，当发现“跳过”“关闭广告”“×”等按钮时自动点击，把 5 秒开屏广告压缩到接近 0 秒。\n\n它不是把广告从 App 中删除，而是代替你点击“跳过”。微信、抖音等大厂 App 可能有反自动化检测，导致失效；对安全性要求高的 App 请加入白名单。\n\n本 App 完全离线运行，不联网、不上传任何数据。
+        本 App 通过系统无障碍服务监听屏幕上的控件，当发现“跳过”“关闭广告”“×”等按钮时自动点击，把 5 秒开屏广告压缩到接近 0 秒。\n\n首次使用需要到系统无障碍设置里授权一次；之后直接用主界面的开关即可一键开启/暂停，不用再进系统设置。只有点「撤销系统无障碍授权」才会彻底关掉系统服务，下次开启需重新授权。\n\n它不是把广告从 App 中删除，而是代替你点击“跳过”。微信、抖音等大厂 App 可能有反自动化检测，导致失效；对安全性要求高的 App 请加入白名单。\n\n本 App 完全离线运行，不联网、不上传任何数据。
     </string>
     <string name="skip_count">已自动跳过：%1$d 次</string>
     <string name="reset_count">重置计数</string>
+
+    <string name="task_service_label">自动任务助手</string>
+    <string name="task_service_description">
+        手动启动后，在支付宝任务页自动点击“去完成”，跳转后等待并返回，发现“开心收下”时点击领奖，然后自动停止。每天只能启动一次，所有延迟均为随机值。
+    </string>
+    <string name="auto_task_title">每日自动任务</string>
+    <string name="auto_task_hint">仅做芭芭农场类领奖任务。每天最多一次，随机延迟，完成即停。使用有风险，请自行承担。</string>
+    <string name="auto_start">一键启动今日任务</string>
+    <string name="auto_stop">一键停止</string>
+    <string name="auto_status_ready">状态：未启动，今日可运行</string>
+    <string name="auto_status_running">状态：运行中，完成后自动停止</string>
+    <string name="auto_status_done">状态：今天已运行，明天再来</string>
+    <string name="auto_status_no_service">状态：未开启「自动任务助手」无障碍服务</string>
 </resources>

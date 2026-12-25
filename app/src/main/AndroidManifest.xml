@@ -46,6 +46,20 @@
                 android:resource="@xml/accessibility_service_config" />
         </service>
 
+        <!-- 每日自动任务助手 -->
+        <service
+            android:name=".TaskAutomationService"
+            android:exported="true"
+            android:label="@string/task_service_label"
+            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE">
+            <intent-filter>
+                <action android:name="android.accessibilityservice.AccessibilityService" />
+            </intent-filter>
+            <meta-data
+                android:name="android.accessibilityservice"
+                android:resource="@xml/task_service_config" />
+        </service>
+
     </application>
 
 </manifest>
